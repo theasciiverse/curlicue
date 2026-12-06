@@ -1,0 +1,43 @@
+schema_version = 1
+id = "curlicue"
+kind = "game"
+title = "Curlicue"
+description = "Two keys each, never stop, don't touch the lines! Two to six players at one keyboard steer curling lines that leave trails with gaps; the last one curling takes the round. With gamepads, computer players, power-ups and local network play."
+year = 2026
+new = true
+license = "MIT"
+repo = "theasciiverse/curlicue"
+provenance = "Asciiverse made Curlicue in Rust in 2026, in the spirit of the one-keyboard line game two Czech programmers wrote for DOS in 1995, made for six friends crowded round one computer."
+topics = ["party", "multiplayer", "hot-seat", "one keyboard", "lan", "computer opponents", "power-ups", "gamepad", "braille"]
+genre = "arcade"
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# settings and the session log go to $XDG_STATE_HOME/curlicue
+[exec]
+game = "curlicue"
+args = []
+
+[min_terminal]
+cols = 80
+rows = 24
+
+[requires]
+utf8 = true
+color = "truecolor"
+mouse = false
+gamepad = true
+glyphs = ["braille"]
+
+system_deps = ["libasound2", "libudev1"]
+
+# 100x30, asciiverse/record-preview.sh: six computer players with
+# power-ups for two rounds, then the title's spiral
+[media]
+cast = "asciiverse/curlicue.cast"
+thumbnail_at = 30.0
+
+[release]
+source = "github"
